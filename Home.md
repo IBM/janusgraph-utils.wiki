@@ -1,10 +1,10 @@
 # Short Name
 
-Name of the journey
+Develop a scalable graph database app using JanusGraph
 
 # Short Description
 
-Short description of the journey
+Illustrate how to develop a twitter-like application using JanusGraph, covering model creation, data generation, data ingestion, and graph querying. 
 
 # Offering Type
 
