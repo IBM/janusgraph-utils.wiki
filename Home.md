@@ -48,11 +48,13 @@ When the reader has completed this journey, they will understand how to:
 
 # Included components
 
-* [title](link): description
+* [Apache Cassandra](http://cassandra.apache.org/): An open source, scalable, high availability database.
+* [JanusGraph](http://janusgraph.org/): A highly scalable graph database optimized for storing and querying large graphs.
 
 # Featured technologies
 
-* [title](link): description
+* [Databases](https://en.wikipedia.org/wiki/IBM_Information_Management_System#.22Full_Function.22_databases): Repository for storing and managing collections of data.
+* [Java](https://java.com/en/): A secure, object-oriented programming language for creating applications.
 
 # Blog
 
