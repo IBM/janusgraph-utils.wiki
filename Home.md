@@ -8,19 +8,19 @@ Illustrate how to develop a twitter-like application using JanusGraph, covering 
 
 # Offering Type
 
-Cognitive | Cloud | Emerging
+Data
 
 # Introduction
 
-Two sentence introduction
+This journey contains sample code and data for running a twitter-like application in JanusGraph. Developers can use or modify the utility code to build and operate their custom graph applications.
 
 # Author
 
-By Author(s)
+By Chin Huang, Yi-Hong Wang, Ted Chang, Simeon Monov
 
 # Code
 
-link to code repo
+https://github.com/IBM/janusgraph-utils
 
 # Demo
 
