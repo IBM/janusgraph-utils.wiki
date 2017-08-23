@@ -32,12 +32,15 @@ link to youtube video
 
 # Overview
 
-Two to three sentences about what the journey does and uses.
+This journey contains sample data and code for running a twitter-like application in JanusGraph. The utility code illustrates how to OLTP APIs to define schema, ingest data, and query graph. Developers can use or modify the code to build and operate their custom graph applications, or create similar java and groovy files to interact with JanusGraph.
 
 When the reader has completed this journey, they will understand how to:
 
-* goal 1
-* goal 2
+* Generate a synthetic graph dataset
+* Load a graph schema from json
+* Import graph data in csv files into JanusGraph database
+* Query and update graph data using Console and REST API
+* Setup and configure a scalable JanusGraph system
 
 # Flow
 
