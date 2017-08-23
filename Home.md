@@ -32,7 +32,7 @@ link to youtube video
 
 # Overview
 
-This journey contains sample data and code for running a twitter-like application in JanusGraph. The utility code illustrates how to OLTP APIs to define schema, ingest data, and query graph. Developers can use or modify the code to build and operate their custom graph applications, or create similar java and groovy files to interact with JanusGraph.
+This journey contains sample data and code for running a twitter-like application in JanusGraph. The utility code illustrates how to use OLTP APIs to define schema, ingest data, and query graph. Developers can use or modify the code to build and operate their custom graph applications, or create similar java and groovy files to interact with JanusGraph.
 
 When the reader has completed this journey, they will understand how to:
 
