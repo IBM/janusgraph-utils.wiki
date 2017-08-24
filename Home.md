@@ -47,8 +47,8 @@ When the reader has completed this journey, they will understand how to:
 ![](link to architecture.png)
 
 Prerequisites:
-Install and configure JanusGraph, Cassandra, ElasticSearch
-Download and build janusgraph-utils
+a. Install and configure JanusGraph, Cassandra, ElasticSearch
+b. Download and build janusgraph-utils
 
 1. The user generates Twitter sample schema and data using JanusGraph utilities
 2. The user loads schema and imports data in backend servers using JanusGraph utilities
