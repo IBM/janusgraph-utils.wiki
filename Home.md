@@ -46,8 +46,15 @@ When the reader has completed this journey, they will understand how to:
 
 ![](link to architecture.png)
 
-1. Step 1
-2. Step 2
+Prerequisites:
+Install and configure JanusGraph, Cassandra, ElasticSearch
+Download and build janusgraph-utils
+
+1. The user generates Twitter sample schema and data using JanusGraph utilities
+2. The user loads schema and imports data in backend servers using JanusGraph utilities
+3. The user makes search and update requests in a REST/custom client
+4. The client app sends the REST requests to JanusGraph server
+5. The JanusGraph server interacts with backend to process and return graph data
 
 # Included components
 
