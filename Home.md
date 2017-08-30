@@ -51,9 +51,9 @@ Install and configure JanusGraph, Cassandra, ElasticSearch, janusgraph-utils
 
 1. The user generates Twitter sample schema and data using JanusGraph utilities
 2. The user loads schema and imports data in backend servers using JanusGraph utilities
-3. The user makes search and update requests in a REST/custom client
-4. The client app sends the REST requests to JanusGraph server
-5. The JanusGraph server interacts with backend to process and return graph data
+3.1 The user makes search and update requests in a REST/custom client
+3.2 The client app sends the REST requests to JanusGraph server
+3.3 The JanusGraph server interacts with backend to process and return graph data
 
 # Included components
 
