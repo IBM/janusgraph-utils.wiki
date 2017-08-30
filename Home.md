@@ -44,7 +44,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
-![](link to architecture.png)
+![https://github.com/IBM/janusgraph-utils/blob/master/doc/source/images/architecture.png](link to architecture.png)
 
 Prerequisites:
 Install and configure JanusGraph, Cassandra, ElasticSearch, janusgraph-utils
