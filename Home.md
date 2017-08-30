@@ -67,7 +67,7 @@ Install and configure JanusGraph, Cassandra, ElasticSearch, janusgraph-utils
 
 # Blog
 
-blog
+https://janusgraph.wordpress.com/2017/08/30/develop-a-scalable-graph-database-app-using-janusgraph/
 
 # Links
 
