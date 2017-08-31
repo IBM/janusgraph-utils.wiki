@@ -50,15 +50,14 @@ Prerequisites:
 Install and configure JanusGraph, Cassandra, ElasticSearch, janusgraph-utils
 
 1. The user generates Twitter sample schema and data using JanusGraph utilities
-Run the command to generate data into /tmp folder
-* ./run.sh gencsv csv-conf/twitter-like-w-date.json /tmp
-Modify generated files under /tmp
-Change schema.json to ensure unique edges
-* "edgeLabels“, “Follows“, "multiplicity“: from "MULTI“ to “SIMPLE“
-* "edgeLabels“, “Likes“, "multiplicity“: from "MULTI“ to “SIMPLE"
-* "edgeLabels“, “Tweets“, "multiplicity“: from "MULTI“ to “ONE2MANY"
-Change User.csv so the super user name matches the one in sample queries
-* Change line 2 (node_id = 1), User to “Indiana Jones”, run sed -i '2s/.*/1,Indiana Jones/' /tmp/User.csv
+* Run the command to generate data into /tmp folder
+ ./run.sh gencsv csv-conf/twitter-like-w-date.json /tmp
+* Change /tmp/schema.json to ensure unique edges
+ "edgeLabels“, “Follows“, "multiplicity“: from "MULTI“ to “SIMPLE“
+ "edgeLabels“, “Likes“, "multiplicity“: from "MULTI“ to “SIMPLE"
+ "edgeLabels“, “Tweets“, "multiplicity“: from "MULTI“ to “ONE2MANY"
+* Change /tmp/User.csv so the super user name matches the one in sample queries
+  Change line 2 (node_id = 1), User to “Indiana Jones”, run sed -i '2s/.*/1,Indiana Jones/' /tmp/User.csv
 
 2. The user loads schema and imports data in backend servers using JanusGraph utilities
 3. The user makes search and update requests in a REST/custom client
