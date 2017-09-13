@@ -70,4 +70,4 @@ https://janusgraph.wordpress.com/2017/08/30/develop-a-scalable-graph-database-ap
 
 # Links
 
-* [title](link): description
+* [JanusGraph](http://docs.janusgraph.org/0.1.0-SNAPSHOT/): JanusGraph is a highly scalable graph database optimized for storing and querying large graphs with billions of vertices and edges distributed across a multi-machine cluster.
