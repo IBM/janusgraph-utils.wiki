@@ -23,12 +23,11 @@ By Chin Huang, Yi-Hong Wang, Ted Chang, Simeon Monov
 https://github.com/IBM/janusgraph-utils
 
 # Demo
-
-link to demo video
+N/A
 
 # Video
 
-link to youtube video
+N/A
 
 # Overview
 
