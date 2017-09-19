@@ -41,8 +41,8 @@ When the reader has completed this journey, they will understand how to:
 * Query and update graph data using Console and REST API
 * Setup and configure a scalable JanusGraph system
 
-![](https://github.com/IBM/janusgraph-utils/blob/master/doc/source/images/architecture.png)
 # Flow
+![](https://github.com/IBM/janusgraph-utils/blob/master/doc/source/images/architecture.png)
 
 Prerequisites:
 Install and configure JanusGraph, Cassandra, ElasticSearch, janusgraph-utils
