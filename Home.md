@@ -1,6 +1,6 @@
 # Short Name
 
-Develop a scalable graph database app using JanusGraph
+Develop a graph database app using JanusGraph
 
 # Short Description
 
@@ -39,7 +39,7 @@ When the reader has completed this journey, they will understand how to:
 * Load a graph schema from json
 * Import graph data in csv files into JanusGraph database
 * Query and update graph data using Console and REST API
-* Setup and configure a scalable JanusGraph system
+* Setup and configure a distributed JanusGraph system
 
 # Flow
 ![](https://github.com/IBM/janusgraph-utils/blob/master/doc/source/images/architecture.png)
