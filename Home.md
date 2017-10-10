@@ -65,7 +65,34 @@ Install and configure JanusGraph, Cassandra, ElasticSearch, janusgraph-utils
 
 # Blog
 
-https://janusgraph.wordpress.com/2017/08/30/develop-a-scalable-graph-database-app-using-janusgraph/
+* Title: Develop a scalable graph database app using JanusGraph
+* Author: Chin Huang
+
+Graph databases are particularly useful and powerful when working with complex hierarchical data structures. The application data is modelled and stored as nodes, edges, and properties to represent entities, relationships, and their attributes. A graph query language, instead of traditional SQL, is used to retrieve and manipulate data by traversing the graph over potentially a number of edges and nodes.
+
+This journey provides a sample Twitter app and utility code to help you become familiar with developing a graph database application in JanusGraph, an open source scalable graph database solution.
+
+The sample Twitter app consists of two parts:
+
+1. The data model defines users and messages as nodes, and user actions as edges. A few indexes are included to utilize both the storage and the index backends for better query performance. You will be able to take the model to generate and import schema and data in JanusGraph in a few minutes. The sample schema can be found in the journey.
+
+2. The sample queries are prepared for you to make basic search requests such as “find the tweets by your best friend in Jan 2017”, “find his/her tweets that his/her followers retweeted”, and write requests such as “create a user” and “create a tweet”. The easiest way to try queries out is in the Gremlin Console or using REST calls.
+
+The utility code supports three key features:
+
+1. Load schema: The schema importer reads GraphSON schema document and writes to JanusGraph. You can either run groovy script in the Gremlin Console or use sh with loadsch option to load the schema using JanusGraph Java API.
+
+2. Generate data: The data generator takes a data model and generates a schema file, a few CSV files for graph data, and a data mapper file that defines the relationships between the graph schema and the contents in the CSV
+
+3. Import data from CSV files: The CSV data importer imports graph data into JanusGraph using a schema file, a mapper file, and typically a few CSV data. While the data generator can generate these files, you can also create them from scratch for your particular datasets. Another cool feature is that the importer uses multiple workers to achieve full speed of data import. It is a good example of client apps using JanusGraph Java APIs to directly interact with the graph.
+
+We also provide architecture diagram and instructions to show how to deploy and configure a distributed JanusGraph environment. The sample however can run with all components on a single server or virtual machine so you can quickly see the graph system in action.
+
+Building a graph database application is fun. Be sure to get started with our journey, run the Twitter sample, and check out the utility code. You should be able to develop your own applications soon!
+
+Please give us your feedback, and consider code contributions to help make JanusGraph and the utility even better in the future.
+
+also available at: https://janusgraph.wordpress.com/2017/08/30/develop-a-scalable-graph-database-app-using-janusgraph/
 
 # Links
 
