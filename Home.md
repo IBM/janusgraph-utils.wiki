@@ -16,18 +16,19 @@ This journey contains sample code and data for running a twitter-like applicatio
 
 # Author
 
-By Chin Huang, Yi-Hong Wang, Ted Chang, Simeon Monov
+By [Chin Huang](https://developer.ibm.com/code/advocates/chin-huang/), [Yi-Hong Wang](https://developer.ibm.com/code/advocates/yi-hong-wang), [Ted Chang](https://www.linkedin.com/in/tedhtchang), [Simeon Monov](https://www.linkedin.com/in/simeon-monov-bb044b/)
 
 # Code
 
-https://github.com/IBM/janusgraph-utils
+* https://github.com/IBM/janusgraph-utils
 
 # Demo
-N/A
+
+* N/A
 
 # Video
 
-https://www.youtube.com/watch?v=1TQcPWgPvF8
+* https://www.youtube.com/watch?v=1TQcPWgPvF8
 
 # Overview
 
