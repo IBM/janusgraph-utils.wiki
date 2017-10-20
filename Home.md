@@ -3,8 +3,7 @@
 Develop a graph database app using JanusGraph
 
 # Short Description
-
-Illustrate how to develop a twitter-like application using JanusGraph, covering model creation, data generation, data ingestion, and graph querying. 
+This developer journey contains utility code and sample data for running a Twitter-like application in JanusGraph. Following a few simple steps, you will be able to see the essential parts of a graph application, such as schema, data, and use of APIs to ingest and query graph data. The schema loader and data importer code can be customized for your use cases. Additionally the data generator provides a convenient way to create test data in different sizes and shapes. So you can easily simulate real data and verify system performance to shorten development time.
 
 # Offering Type
 
